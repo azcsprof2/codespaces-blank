@@ -1,0 +1,34 @@
+# ============================================================
+# DEMO 1 — WHEN FACTS DON'T CONNECT
+# ============================================================
+
+# The system stores facts as isolated entries.
+# Each statement exists independently.
+
+facts = {
+    "Alice_loves_Bob": True,
+    "Alice_loves_Charlie": True
+}
+
+# The system can check whether a specific statement exists.
+
+print("Does Alice love Bob?")
+print(facts.get("Alice_loves_Bob"))
+
+print()
+
+# But now ask a more general question.
+
+print("Who does Alice love?")
+
+# The system has no structure for answering this.
+# It only knows exact statement names.
+
+for fact in facts:
+    print(fact)
+
+print()
+
+# The information technically exists.
+# But the representation does not organize
+# relationships in a queryable way.
